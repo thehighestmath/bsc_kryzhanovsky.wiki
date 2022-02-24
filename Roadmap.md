@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/thehighestmath/bsc_kryzhanovsky/blob/wiki-resources/roadmap.png)
+![](https://raw.githubusercontent.com/thehighestmath/bsc_kryzhanovsky/wiki-resources/roadmap.png)
 |Дата|Задача|
 |-|-|
 | 28.02.2022 | Разработать элементарную симуляцию дрона (захардкоженный путь) |
